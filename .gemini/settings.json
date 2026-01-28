@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "afids_agent": {
+      "command": "bash",
+      "args": [
+        "/Users/alaataha/Documents/extra_hw1/AFIDS_Agent/run_agent.sh"
+      ]
+    }
+  }
+}
